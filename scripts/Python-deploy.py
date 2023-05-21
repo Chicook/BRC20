@@ -1,3 +1,4 @@
+import utils.session
 import os
 
 def print_data():
